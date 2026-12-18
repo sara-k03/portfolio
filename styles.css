@@ -56,7 +56,7 @@ html, body {
   outline: none;
 }
 
-.hero a.project-box {
+.hero .project-box {
   margin-top: 72px;
   width: 100%;
   max-width: 540px;
@@ -73,6 +73,11 @@ html, body {
   transition: background-color 0.15s, color 0.15s;
 }
 
+/* Stacked project boxes sit closer together. */
+.hero .project-box + .project-box {
+  margin-top: 16px;
+}
+
 .hero a.project-box:hover,
 .hero a.project-box:focus-visible {
   background: var(--accent);
@@ -80,5 +85,5 @@ html, body {
 }
 
 @media (max-width: 600px) {
-  .hero a.project-box { margin-top: 48px; }
+  .hero .project-box { margin-top: 48px; }
 }
